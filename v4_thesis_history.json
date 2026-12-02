@@ -1,86 +1,86 @@
 {
   "latest": {
     "ORCL": {
-      "date": "2026-12-01",
-      "price": 110.44,
-      "forward_pe": 9.986608,
+      "date": "2026-12-03",
+      "price": 107.06,
+      "forward_pe": 9.680969,
       "growth_estimate_pct": 35.68,
       "source": "https://finance.yahoo.com/quote/ORCL"
     },
     "TMUS": {
-      "date": "2026-12-01",
-      "price": 169.1,
-      "forward_pe": 11.861931,
+      "date": "2026-12-03",
+      "price": 172.795,
+      "forward_pe": 12.121125,
       "growth_estimate_pct": 25.11,
       "source": "https://finance.yahoo.com/quote/TMUS"
     },
     "BKNG": {
-      "date": "2026-12-01",
-      "price": 149.9,
-      "forward_pe": 12.251876,
+      "date": "2026-12-03",
+      "price": 152.205,
+      "forward_pe": 12.440273,
       "growth_estimate_pct": 17.47,
       "source": "https://finance.yahoo.com/quote/BKNG"
     },
     "COST": {
-      "date": "2026-11-27",
-      "price": 1086.8101,
-      "forward_pe": 43.39696,
+      "date": "2026-12-03",
+      "price": 1089.97,
+      "forward_pe": 43.49441,
       "growth_estimate_pct": 10.13,
       "source": "https://finance.yahoo.com/quote/COST"
     },
     "UNH": {
-      "date": "2026-11-27",
-      "price": 346.19,
-      "forward_pe": 14.74802,
+      "date": "2026-12-03",
+      "price": 357.535,
+      "forward_pe": 15.235742,
       "growth_estimate_pct": 13.87,
       "source": "https://finance.yahoo.com/quote/UNH"
     },
     "BRK-B": {
-      "date": "2026-11-27",
-      "price": 579.32,
-      "forward_pe": 25.390265,
+      "date": "2026-12-03",
+      "price": 574.04,
+      "forward_pe": 25.158854,
       "growth_estimate_pct": 0.4,
       "source": "https://finance.yahoo.com/quote/BRK-B"
     },
     "DE": {
-      "date": "2026-11-27",
-      "price": 641.02,
-      "forward_pe": 27.979055,
-      "growth_estimate_pct": 37.05,
+      "date": "2026-12-03",
+      "price": 647.89,
+      "forward_pe": 28.278915,
+      "growth_estimate_pct": 35.49,
       "source": "https://finance.yahoo.com/quote/DE"
     },
     "EOG": {
-      "date": "2026-11-27",
-      "price": 148.31,
-      "forward_pe": 8.718579,
-      "growth_estimate_pct": -9.56,
+      "date": "2026-12-03",
+      "price": 154.46,
+      "forward_pe": 9.080114,
+      "growth_estimate_pct": -9.69,
       "source": "https://finance.yahoo.com/quote/EOG"
     },
     "LIN": {
-      "date": "2026-11-27",
-      "price": 524.61,
-      "forward_pe": 26.817398,
-      "growth_estimate_pct": 13.81,
+      "date": "2026-12-03",
+      "price": 522.655,
+      "forward_pe": 26.708508,
+      "growth_estimate_pct": 13.93,
       "source": "https://finance.yahoo.com/quote/LIN"
     },
     "DUK": {
-      "date": "2026-11-27",
-      "price": 131.9,
-      "forward_pe": 18.40382,
+      "date": "2026-12-03",
+      "price": 131.49,
+      "forward_pe": 18.346615,
       "growth_estimate_pct": 6.08,
       "source": "https://finance.yahoo.com/quote/DUK"
     },
     "EQIX": {
-      "date": "2026-11-27",
-      "price": 978.22,
-      "forward_pe": 47.26842,
+      "date": "2026-12-03",
+      "price": 1019.42,
+      "forward_pe": 49.259243,
       "growth_estimate_pct": 10.45,
       "source": "https://finance.yahoo.com/quote/EQIX"
     },
     "NVDA": {
-      "date": "2026-12-01",
-      "price": 152.55,
-      "forward_pe": 9.186837,
+      "date": "2026-12-03",
+      "price": 152.6001,
+      "forward_pe": 9.189854,
       "growth_estimate_pct": 71.68,
       "source": "https://finance.yahoo.com/quote/NVDA"
     },
@@ -330,10 +330,10 @@
       "source": "https://finance.yahoo.com/quote/AMT"
     },
     "AVGO": {
-      "date": "2026-11-18",
-      "price": 341.6,
-      "forward_pe": 17.595514,
-      "growth_estimate_pct": 66.44,
+      "date": "2026-12-03",
+      "price": 342.27,
+      "forward_pe": 17.70986,
+      "growth_estimate_pct": 65.66,
       "source": "https://finance.yahoo.com/quote/AVGO"
     },
     "ADBE": {
@@ -468,7 +468,14 @@
       "forward_pe": 8.5625,
       "growth_estimate_pct": -13.85,
       "source": "https://finance.yahoo.com/quote/UVE"
+    },
+    "CRDO": {
+      "date": "2026-12-03",
+      "price": 111.25,
+      "forward_pe": 11.188079,
+      "growth_estimate_pct": 54.27,
+      "source": "https://finance.yahoo.com/quote/CRDO"
     }
   },
-  "last_sent_date": "2026-12-01"
+  "last_sent_date": "2026-12-03"
 }
