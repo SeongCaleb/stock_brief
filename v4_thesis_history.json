@@ -1,21 +1,21 @@
 {
   "latest": {
     "ORCL": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "price": 97.52,
       "forward_pe": 8.818308,
       "growth_estimate_pct": 35.68,
       "source": "https://finance.yahoo.com/quote/ORCL"
     },
     "TMUS": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "price": 168.17,
       "forward_pe": 11.796693,
       "growth_estimate_pct": 25.42,
       "source": "https://finance.yahoo.com/quote/TMUS"
     },
     "BKNG": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "price": 150.5,
       "forward_pe": 12.287751,
       "growth_estimate_pct": 17.62,
@@ -78,7 +78,7 @@
       "source": "https://finance.yahoo.com/quote/EQIX"
     },
     "NVDA": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "price": 138.81,
       "forward_pe": 8.359389,
       "growth_estimate_pct": 71.97,
@@ -260,72 +260,72 @@
       "source": "https://finance.yahoo.com/quote/AMZN"
     },
     "NFLX": {
-      "date": "2026-12-01",
-      "price": 61.58,
-      "forward_pe": 16.339289,
+      "date": "2026-12-06",
+      "price": 57.98,
+      "forward_pe": 15.384085,
       "growth_estimate_pct": 5.38,
       "source": "https://finance.yahoo.com/quote/NFLX"
     },
     "MCD": {
-      "date": "2026-12-01",
-      "price": 278.42,
-      "forward_pe": 20.39226,
-      "growth_estimate_pct": 5.52,
+      "date": "2026-12-06",
+      "price": 284.64,
+      "forward_pe": 20.866951,
+      "growth_estimate_pct": 5.45,
       "source": "https://finance.yahoo.com/quote/MCD"
     },
     "PEP": {
-      "date": "2026-12-01",
-      "price": 142.19,
-      "forward_pe": 16.545534,
-      "growth_estimate_pct": 2.33,
+      "date": "2026-12-06",
+      "price": 138.17,
+      "forward_pe": 16.08238,
+      "growth_estimate_pct": 2.3,
       "source": "https://finance.yahoo.com/quote/PEP"
     },
     "JNJ": {
-      "date": "2026-12-01",
-      "price": 270.96,
-      "forward_pe": 23.341555,
-      "growth_estimate_pct": 4.4,
+      "date": "2026-12-06",
+      "price": 268.29,
+      "forward_pe": 23.204544,
+      "growth_estimate_pct": 12.88,
       "source": "https://finance.yahoo.com/quote/JNJ"
     },
     "V": {
-      "date": "2026-12-01",
-      "price": 428.75,
-      "forward_pe": 25.014002,
-      "growth_estimate_pct": 14.03,
+      "date": "2026-12-06",
+      "price": 430.97,
+      "forward_pe": 25.14352,
+      "growth_estimate_pct": 14.07,
       "source": "https://finance.yahoo.com/quote/V"
     },
     "HON": {
-      "date": "2026-12-01",
-      "price": 228.18,
-      "forward_pe": 23.105267,
+      "date": "2026-12-06",
+      "price": 232.74,
+      "forward_pe": 23.567009,
       "growth_estimate_pct": 17.32,
       "source": "https://finance.yahoo.com/quote/HON"
     },
     "COP": {
-      "date": "2026-12-01",
-      "price": 138.48,
-      "forward_pe": 12.048654,
-      "growth_estimate_pct": -4.66,
+      "date": "2026-12-06",
+      "price": 137.33,
+      "forward_pe": 11.948597,
+      "growth_estimate_pct": -4.46,
       "source": "https://finance.yahoo.com/quote/COP"
     },
     "APD": {
-      "date": "2026-12-01",
-      "price": 318.21,
-      "forward_pe": 20.477942,
+      "date": "2026-12-06",
+      "price": 318.48,
+      "forward_pe": 20.495304,
       "growth_estimate_pct": 8.12,
       "source": "https://finance.yahoo.com/quote/APD"
     },
     "NEE": {
-      "date": "2026-12-01",
-      "price": 85.0,
-      "forward_pe": 19.41965,
-      "growth_estimate_pct": 8.67,
+      "date": "2026-12-06",
+      "price": 87.44,
+      "forward_pe": 20.010895,
+      "growth_estimate_pct": 8.62,
       "source": "https://finance.yahoo.com/quote/NEE"
     },
     "AMT": {
-      "date": "2026-12-01",
-      "price": 184.57,
-      "forward_pe": 26.442808,
+      "date": "2026-12-06",
+      "price": 187.78,
+      "forward_pe": 26.902695,
       "growth_estimate_pct": 0.28,
       "source": "https://finance.yahoo.com/quote/AMT"
     },
@@ -477,5 +477,5 @@
       "source": "https://finance.yahoo.com/quote/CRDO"
     }
   },
-  "last_sent_date": "2026-12-05"
+  "last_sent_date": "2026-12-06"
 }
