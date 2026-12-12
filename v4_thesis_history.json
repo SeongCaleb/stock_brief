@@ -1,87 +1,87 @@
 {
   "latest": {
     "ORCL": {
-      "date": "2026-12-11",
-      "price": 96.76,
-      "forward_pe": 8.7645645,
+      "date": "2026-12-12",
+      "price": 97.18,
+      "forward_pe": 8.802608,
       "growth_estimate_pct": 35.43,
       "source": "https://finance.yahoo.com/quote/ORCL"
     },
     "TMUS": {
-      "date": "2026-12-11",
-      "price": 161.43,
-      "forward_pe": 11.349559,
-      "growth_estimate_pct": 25.42,
+      "date": "2026-12-12",
+      "price": 158.27,
+      "forward_pe": 11.011267,
+      "growth_estimate_pct": 25.05,
       "source": "https://finance.yahoo.com/quote/TMUS"
     },
     "BKNG": {
-      "date": "2026-12-11",
-      "price": 151.58,
-      "forward_pe": 12.37216,
+      "date": "2026-12-12",
+      "price": 155.47,
+      "forward_pe": 12.689668,
       "growth_estimate_pct": 17.62,
       "source": "https://finance.yahoo.com/quote/BKNG"
     },
     "COST": {
-      "date": "2026-12-07",
-      "price": 1105.04,
-      "forward_pe": 44.099995,
-      "growth_estimate_pct": 10.18,
+      "date": "2026-12-12",
+      "price": 1048.88,
+      "forward_pe": 41.858757,
+      "growth_estimate_pct": 9.75,
       "source": "https://finance.yahoo.com/quote/COST"
     },
     "UNH": {
-      "date": "2026-12-07",
-      "price": 362.16,
-      "forward_pe": 15.432828,
-      "growth_estimate_pct": 13.87,
+      "date": "2026-12-12",
+      "price": 341.69,
+      "forward_pe": 14.565512,
+      "growth_estimate_pct": 13.84,
       "source": "https://finance.yahoo.com/quote/UNH"
     },
     "BRK-B": {
-      "date": "2026-12-07",
-      "price": 581.95,
-      "forward_pe": 25.505531,
+      "date": "2026-12-12",
+      "price": 560.72,
+      "forward_pe": 24.575068,
       "growth_estimate_pct": 0.4,
       "source": "https://finance.yahoo.com/quote/BRK-B"
     },
     "DE": {
-      "date": "2026-12-07",
-      "price": 670.16,
-      "forward_pe": 25.324453,
-      "growth_estimate_pct": 35.49,
+      "date": "2026-12-12",
+      "price": 629.22,
+      "forward_pe": 23.777386,
+      "growth_estimate_pct": 35.78,
       "source": "https://finance.yahoo.com/quote/DE"
     },
     "EOG": {
-      "date": "2026-12-07",
-      "price": 149.91,
-      "forward_pe": 8.812637,
-      "growth_estimate_pct": -9.58,
+      "date": "2026-12-12",
+      "price": 140.0,
+      "forward_pe": 8.230066,
+      "growth_estimate_pct": -10.87,
       "source": "https://finance.yahoo.com/quote/EOG"
     },
     "LIN": {
-      "date": "2026-12-07",
-      "price": 528.92,
-      "forward_pe": 27.028658,
+      "date": "2026-12-12",
+      "price": 504.56,
+      "forward_pe": 25.783823,
       "growth_estimate_pct": 13.93,
       "source": "https://finance.yahoo.com/quote/LIN"
     },
     "DUK": {
-      "date": "2026-12-07",
-      "price": 132.17,
-      "forward_pe": 18.437866,
-      "growth_estimate_pct": 6.17,
+      "date": "2026-12-12",
+      "price": 126.85,
+      "forward_pe": 17.676659,
+      "growth_estimate_pct": 6.21,
       "source": "https://finance.yahoo.com/quote/DUK"
     },
     "EQIX": {
-      "date": "2026-12-07",
-      "price": 1014.52,
-      "forward_pe": 49.022472,
-      "growth_estimate_pct": 10.45,
+      "date": "2026-12-12",
+      "price": 985.81,
+      "forward_pe": 48.39916,
+      "growth_estimate_pct": 9.13,
       "source": "https://finance.yahoo.com/quote/EQIX"
     },
     "NVDA": {
-      "date": "2026-12-11",
-      "price": 125.57,
-      "forward_pe": 7.5403514,
-      "growth_estimate_pct": 72.47,
+      "date": "2026-12-12",
+      "price": 127.53,
+      "forward_pe": 7.658668,
+      "growth_estimate_pct": 72.46,
       "source": "https://finance.yahoo.com/quote/NVDA"
     },
     "CRM": {
@@ -482,7 +482,14 @@
       "forward_pe": 16.634306,
       "growth_estimate_pct": 3.98,
       "source": "https://finance.yahoo.com/quote/GME"
+    },
+    "LOMA": {
+      "date": "2026-12-12",
+      "price": 9.31,
+      "forward_pe": 11.895787,
+      "growth_estimate_pct": 35.63,
+      "source": "https://finance.yahoo.com/quote/LOMA"
     }
   },
-  "last_sent_date": "2026-12-11"
+  "last_sent_date": "2026-12-12"
 }
