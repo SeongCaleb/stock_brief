@@ -6320,9 +6320,169 @@
       "voo_price": 648.43,
       "score": null,
       "reason": "가격 또는 최소 실적 지표 수집 실패"
+    },
+    {
+      "date": "2026-12-13",
+      "ticker": "TMUS",
+      "action": "분할 매수 검토",
+      "price": 158.27,
+      "price_as_of": "2026-12-11",
+      "voo_price": 648.43,
+      "score": 77,
+      "reason": "상대적으로 양호한 성장·가격·재무 조건"
+    },
+    {
+      "date": "2026-12-13",
+      "ticker": "BKNG",
+      "action": "분할 매수 검토",
+      "price": 155.47,
+      "price_as_of": "2026-12-11",
+      "voo_price": 648.43,
+      "score": 73,
+      "reason": "상대적으로 양호한 성장·가격·재무 조건"
+    },
+    {
+      "date": "2026-12-13",
+      "ticker": "ABBV",
+      "action": "분할 매수 검토",
+      "price": 290.78,
+      "price_as_of": "2026-12-11",
+      "voo_price": 648.43,
+      "score": 71,
+      "reason": "상대적으로 양호한 성장·가격·재무 조건"
+    },
+    {
+      "date": "2026-12-13",
+      "ticker": "DIS",
+      "action": "분할 매수 검토",
+      "price": 131.7,
+      "price_as_of": "2026-12-11",
+      "voo_price": 648.43,
+      "score": 70,
+      "reason": "상대적으로 양호한 성장·가격·재무 조건"
+    },
+    {
+      "date": "2026-12-13",
+      "ticker": "TSM",
+      "action": "조건부 진입 대기",
+      "price": 330.97,
+      "price_as_of": "2026-12-11",
+      "voo_price": 648.43,
+      "score": 84,
+      "reason": "3개월 급락에 따른 하락 추세·실적 원인 확인"
+    },
+    {
+      "date": "2026-12-13",
+      "ticker": "ORCL",
+      "action": "조건부 진입 대기",
+      "price": 97.18,
+      "price_as_of": "2026-12-11",
+      "voo_price": 648.43,
+      "score": 73,
+      "reason": "큰 폭의 잉여현금흐름 적자: 자본지출·차입부담 회복 확인 전 적극 매수 보류"
+    },
+    {
+      "date": "2026-12-13",
+      "ticker": "NEM",
+      "action": "조건부 진입 대기",
+      "price": 108.16,
+      "price_as_of": "2026-12-11",
+      "voo_price": 648.43,
+      "score": 65,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-13",
+      "ticker": "ETN",
+      "action": "조건부 진입 대기",
+      "price": 320.37,
+      "price_as_of": "2026-12-11",
+      "voo_price": 648.43,
+      "score": 60,
+      "reason": "3개월 급락에 따른 하락 추세·실적 원인 확인"
+    },
+    {
+      "date": "2026-12-13",
+      "ticker": "AAPL",
+      "action": "조건부 진입 대기",
+      "price": 338.65,
+      "price_as_of": "2026-12-11",
+      "voo_price": 648.43,
+      "score": 54,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-13",
+      "ticker": "ADBE",
+      "action": "조건부 진입 대기",
+      "price": 207.89,
+      "price_as_of": "2026-12-11",
+      "voo_price": 648.43,
+      "score": 53,
+      "reason": "3개월 급락에 따른 하락 추세·실적 원인 확인"
+    },
+    {
+      "date": "2026-12-13",
+      "ticker": "SO",
+      "action": "조건부 진입 대기",
+      "price": 92.47,
+      "price_as_of": "2026-12-11",
+      "voo_price": 648.43,
+      "score": 53,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-13",
+      "ticker": "GS",
+      "action": "조건부 진입 대기",
+      "price": 792.53,
+      "price_as_of": "2026-12-11",
+      "voo_price": 648.43,
+      "score": 48,
+      "reason": "3개월 급락에 따른 하락 추세·실적 원인 확인"
+    },
+    {
+      "date": "2026-12-13",
+      "ticker": "AMZN",
+      "action": "대기",
+      "price": 252.39,
+      "price_as_of": "2026-12-11T00:00:00+00:00",
+      "voo_price": 648.43,
+      "score": null,
+      "reason": "가격 또는 최소 실적 지표 수집 실패"
+    },
+    {
+      "date": "2026-12-13",
+      "ticker": "PG",
+      "action": "대기",
+      "price": 173.06,
+      "price_as_of": "2026-12-11T00:00:00+00:00",
+      "voo_price": 648.43,
+      "score": null,
+      "reason": "가격 또는 최소 실적 지표 수집 실패"
+    },
+    {
+      "date": "2026-12-13",
+      "ticker": "XOM",
+      "action": "대기",
+      "price": 152.54,
+      "price_as_of": "2026-12-11T00:00:00+00:00",
+      "voo_price": 648.43,
+      "score": null,
+      "reason": "가격 또는 최소 실적 지표 수집 실패"
+    },
+    {
+      "date": "2026-12-13",
+      "ticker": "O",
+      "action": "대기",
+      "price": 58.79,
+      "price_as_of": "2026-12-11T00:00:00+00:00",
+      "voo_price": 648.43,
+      "score": null,
+      "reason": "가격 또는 최소 실적 지표 수집 실패"
     }
   ],
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "last_allocation": {
     "cash_short": 45,
     "us_index": 25,
