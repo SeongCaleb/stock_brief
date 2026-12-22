@@ -1,86 +1,86 @@
 {
   "latest": {
     "ORCL": {
-      "date": "2026-12-21",
-      "price": 120.46,
-      "forward_pe": 11.098714,
-      "growth_estimate_pct": 32.35,
+      "date": "2026-12-22",
+      "price": 120.98,
+      "forward_pe": 11.131333,
+      "growth_estimate_pct": 32.51,
       "source": "https://finance.yahoo.com/quote/ORCL"
     },
     "TMUS": {
-      "date": "2026-12-21",
-      "price": 164.96,
-      "forward_pe": 11.476708,
+      "date": "2026-12-22",
+      "price": 168.55,
+      "forward_pe": 11.726474,
       "growth_estimate_pct": 24.76,
       "source": "https://finance.yahoo.com/quote/TMUS"
     },
     "BKNG": {
-      "date": "2026-12-21",
-      "price": 153.22,
-      "forward_pe": 12.50602,
-      "growth_estimate_pct": 17.62,
+      "date": "2026-12-22",
+      "price": 151.25,
+      "forward_pe": 12.366756,
+      "growth_estimate_pct": 17.43,
       "source": "https://finance.yahoo.com/quote/BKNG"
     },
     "COST": {
-      "date": "2026-12-17",
-      "price": 1013.51,
-      "forward_pe": 40.44721,
+      "date": "2026-12-22",
+      "price": 1030.5601,
+      "forward_pe": 41.11667,
       "growth_estimate_pct": 9.15,
       "source": "https://finance.yahoo.com/quote/COST"
     },
     "UNH": {
-      "date": "2026-12-17",
-      "price": 338.88,
-      "forward_pe": 14.439172,
-      "growth_estimate_pct": 13.83,
+      "date": "2026-12-22",
+      "price": 348.73,
+      "forward_pe": 14.755325,
+      "growth_estimate_pct": 14.11,
       "source": "https://finance.yahoo.com/quote/UNH"
     },
     "BRK-B": {
-      "date": "2026-12-17",
-      "price": 558.17,
-      "forward_pe": 24.463306,
+      "date": "2026-12-22",
+      "price": 577.74,
+      "forward_pe": 25.321016,
       "growth_estimate_pct": 0.4,
       "source": "https://finance.yahoo.com/quote/BRK-B"
     },
     "DE": {
-      "date": "2026-12-17",
-      "price": 604.01,
-      "forward_pe": 22.824734,
+      "date": "2026-12-22",
+      "price": 627.04,
+      "forward_pe": 23.805655,
       "growth_estimate_pct": 36.29,
       "source": "https://finance.yahoo.com/quote/DE"
     },
     "EOG": {
-      "date": "2026-12-17",
-      "price": 134.25,
-      "forward_pe": 8.024368,
+      "date": "2026-12-22",
+      "price": 143.57,
+      "forward_pe": 8.581442,
       "growth_estimate_pct": -11.92,
       "source": "https://finance.yahoo.com/quote/EOG"
     },
     "LIN": {
-      "date": "2026-12-17",
-      "price": 487.91,
-      "forward_pe": 24.945293,
+      "date": "2026-12-22",
+      "price": 500.5,
+      "forward_pe": 25.591793,
       "growth_estimate_pct": 13.93,
       "source": "https://finance.yahoo.com/quote/LIN"
     },
     "DUK": {
-      "date": "2026-12-17",
-      "price": 123.92,
-      "forward_pe": 17.265087,
-      "growth_estimate_pct": 6.17,
+      "date": "2026-12-22",
+      "price": 125.64,
+      "forward_pe": 17.504726,
+      "growth_estimate_pct": 6.14,
       "source": "https://finance.yahoo.com/quote/DUK"
     },
     "EQIX": {
-      "date": "2026-12-17",
-      "price": 1034.4,
-      "forward_pe": 50.784725,
+      "date": "2026-12-22",
+      "price": 1055.02,
+      "forward_pe": 51.79708,
       "growth_estimate_pct": 9.13,
       "source": "https://finance.yahoo.com/quote/EQIX"
     },
     "NVDA": {
-      "date": "2026-12-21",
-      "price": 141.22,
-      "forward_pe": 8.495749,
+      "date": "2026-12-22",
+      "price": 141.44,
+      "forward_pe": 8.508985,
       "growth_estimate_pct": 72.27,
       "source": "https://finance.yahoo.com/quote/NVDA"
     },
@@ -330,10 +330,10 @@
       "source": "https://finance.yahoo.com/quote/AMT"
     },
     "AVGO": {
-      "date": "2026-12-19",
-      "price": 389.05,
-      "forward_pe": 12.743156,
-      "growth_estimate_pct": 55.27,
+      "date": "2026-12-22",
+      "price": 399.79,
+      "forward_pe": 13.027967,
+      "growth_estimate_pct": 55.98,
       "source": "https://finance.yahoo.com/quote/AVGO"
     },
     "ADBE": {
@@ -498,5 +498,5 @@
       "source": "https://finance.yahoo.com/quote/PFE"
     }
   },
-  "last_sent_date": "2026-12-21"
+  "last_sent_date": "2026-12-22"
 }

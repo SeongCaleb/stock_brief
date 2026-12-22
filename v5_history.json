@@ -7560,9 +7560,139 @@
       "voo_price": 670.7,
       "score": null,
       "reason": "가격 또는 최소 실적 지표 수집 실패"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "TMUS",
+      "action": "분할 매수 검토",
+      "price": 168.55,
+      "price_as_of": "2026-12-21",
+      "voo_price": 672.5,
+      "score": 81,
+      "reason": "상대적으로 양호한 성장·가격·재무 조건"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "BKNG",
+      "action": "분할 매수 검토",
+      "price": 151.25,
+      "price_as_of": "2026-12-21",
+      "voo_price": 672.5,
+      "score": 74,
+      "reason": "상대적으로 양호한 성장·가격·재무 조건"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "DE",
+      "action": "분할 매수 검토",
+      "price": 627.04,
+      "price_as_of": "2026-12-21",
+      "voo_price": 672.5,
+      "score": 70,
+      "reason": "상대적으로 양호한 성장·가격·재무 조건"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "AVGO",
+      "action": "조건부 진입 대기",
+      "price": 399.79,
+      "price_as_of": "2026-12-21",
+      "voo_price": 672.5,
+      "score": 87,
+      "reason": "고성장·저PER 조합의 이익 예상기간 및 공급업체 추정 기준 재확인"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "NVDA",
+      "action": "조건부 진입 대기",
+      "price": 141.44,
+      "price_as_of": "2026-12-21",
+      "voo_price": 672.5,
+      "score": 79,
+      "reason": "고성장·저PER 조합의 이익 예상기간 및 공급업체 추정 기준 재확인"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "ORCL",
+      "action": "조건부 진입 대기",
+      "price": 120.98,
+      "price_as_of": "2026-12-21",
+      "voo_price": 672.5,
+      "score": 72,
+      "reason": "큰 폭의 잉여현금흐름 적자: 자본지출·차입부담 회복 확인 전 적극 매수 보류"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "UNH",
+      "action": "조건부 진입 대기",
+      "price": 348.73,
+      "price_as_of": "2026-12-21",
+      "voo_price": 672.5,
+      "score": 65,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "LIN",
+      "action": "조건부 진입 대기",
+      "price": 500.5,
+      "price_as_of": "2026-12-21",
+      "voo_price": 672.5,
+      "score": 60,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "DUK",
+      "action": "조건부 진입 대기",
+      "price": 125.64,
+      "price_as_of": "2026-12-21",
+      "voo_price": 672.5,
+      "score": 55,
+      "reason": "큰 폭의 잉여현금흐름 적자: 자본지출·차입부담 회복 확인 전 적극 매수 보류"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "EOG",
+      "action": "조건부 진입 대기",
+      "price": 143.57,
+      "price_as_of": "2026-12-21",
+      "voo_price": 672.5,
+      "score": 54,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "COST",
+      "action": "조건부 진입 대기",
+      "price": 1030.5601,
+      "price_as_of": "2026-12-21",
+      "voo_price": 672.5,
+      "score": 48,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "EQIX",
+      "action": "대기",
+      "price": 1055.02,
+      "price_as_of": "2026-12-21",
+      "voo_price": 672.5,
+      "score": 44,
+      "reason": "기대 수익 대비 불확실성 또는 가격 부담"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "BRK-B",
+      "action": "대기",
+      "price": 577.74,
+      "price_as_of": "2026-12-21T00:00:00+00:00",
+      "voo_price": 672.5,
+      "score": null,
+      "reason": "가격 또는 최소 실적 지표 수집 실패"
     }
   ],
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "last_allocation": {
     "cash_short": 45,
     "us_index": 25,
@@ -7570,5 +7700,5 @@
     "single_stocks": 10,
     "gold": 5
   },
-  "last_market_regime": "unknown"
+  "last_market_regime": "neutral"
 }
