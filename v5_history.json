@@ -7850,9 +7850,169 @@
       "voo_price": 672.5,
       "score": null,
       "reason": "가격 또는 최소 실적 지표 수집 실패"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "TMUS",
+      "action": "분할 매수 검토",
+      "price": 169.48,
+      "price_as_of": "2026-12-23",
+      "voo_price": 675.39,
+      "score": 81,
+      "reason": "상대적으로 양호한 성장·가격·재무 조건"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "LLY",
+      "action": "분할 매수 검토",
+      "price": 1329.23,
+      "price_as_of": "2026-12-23",
+      "voo_price": 675.39,
+      "score": 80,
+      "reason": "상대적으로 양호한 성장·가격·재무 조건"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "BKNG",
+      "action": "분할 매수 검토",
+      "price": 151.22,
+      "price_as_of": "2026-12-23",
+      "voo_price": 675.39,
+      "score": 75,
+      "reason": "상대적으로 양호한 성장·가격·재무 조건"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "NVDA",
+      "action": "조건부 진입 대기",
+      "price": 140.81,
+      "price_as_of": "2026-12-23",
+      "voo_price": 675.39,
+      "score": 79,
+      "reason": "고성장·저PER 조합의 이익 예상기간 및 공급업체 추정 기준 재확인"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "FCX",
+      "action": "조건부 진입 대기",
+      "price": 51.53,
+      "price_as_of": "2026-12-23",
+      "voo_price": 675.39,
+      "score": 78,
+      "reason": "3개월 급락에 따른 하락 추세·실적 원인 확인"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "ORCL",
+      "action": "조건부 진입 대기",
+      "price": 117.82,
+      "price_as_of": "2026-12-23",
+      "voo_price": 675.39,
+      "score": 73,
+      "reason": "큰 폭의 잉여현금흐름 적자: 자본지출·차입부담 회복 확인 전 적극 매수 보류"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "CAT",
+      "action": "조건부 진입 대기",
+      "price": 586.4,
+      "price_as_of": "2026-12-23",
+      "voo_price": 675.39,
+      "score": 60,
+      "reason": "3개월 급락에 따른 하락 추세·실적 원인 확인"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "BLK",
+      "action": "조건부 진입 대기",
+      "price": 1129.72,
+      "price_as_of": "2026-12-23",
+      "voo_price": 675.39,
+      "score": 59,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "KO",
+      "action": "조건부 진입 대기",
+      "price": 93.59,
+      "price_as_of": "2026-12-23",
+      "voo_price": 675.39,
+      "score": 53,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "CEG",
+      "action": "조건부 진입 대기",
+      "price": 279.81,
+      "price_as_of": "2026-12-22",
+      "voo_price": 675.39,
+      "score": 49,
+      "reason": "큰 폭의 잉여현금흐름 적자: 자본지출·차입부담 회복 확인 전 적극 매수 보류"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "CRM",
+      "action": "조건부 진입 대기",
+      "price": 153.8,
+      "price_as_of": "2026-12-23",
+      "voo_price": 675.39,
+      "score": 49,
+      "reason": "3개월 급락에 따른 하락 추세·실적 원인 확인"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "AB",
+      "action": "조건부 진입 대기",
+      "price": 31.6,
+      "price_as_of": "2026-12-23",
+      "voo_price": 675.39,
+      "score": 45,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "GOOGL",
+      "action": "대기",
+      "price": 289.42,
+      "price_as_of": "2026-12-23T00:00:00+00:00",
+      "voo_price": 675.39,
+      "score": null,
+      "reason": "가격 또는 최소 실적 지표 수집 실패"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "TSLA",
+      "action": "대기",
+      "price": 394.02,
+      "price_as_of": "2026-12-23T00:00:00+00:00",
+      "voo_price": 675.39,
+      "score": null,
+      "reason": "가격 또는 최소 실적 지표 수집 실패"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "CVX",
+      "action": "대기",
+      "price": 208.5,
+      "price_as_of": "2026-12-23T00:00:00+00:00",
+      "voo_price": 675.39,
+      "score": null,
+      "reason": "가격 또는 최소 실적 지표 수집 실패"
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "WELL",
+      "action": "대기",
+      "price": 262.81,
+      "price_as_of": "2026-12-23T00:00:00+00:00",
+      "voo_price": 675.39,
+      "score": null,
+      "reason": "가격 또는 최소 실적 지표 수집 실패"
     }
   ],
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "last_allocation": {
     "cash_short": 45,
     "us_index": 25,
