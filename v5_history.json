@@ -8010,9 +8010,149 @@
       "voo_price": 675.39,
       "score": null,
       "reason": "가격 또는 최소 실적 지표 수집 실패"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "TMUS",
+      "action": "분할 매수 검토",
+      "price": 172.89,
+      "price_as_of": "2026-12-24",
+      "voo_price": 680.68,
+      "score": 82,
+      "reason": "상대적으로 양호한 성장·가격·재무 조건"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "BKNG",
+      "action": "분할 매수 검토",
+      "price": 153.0,
+      "price_as_of": "2026-12-24",
+      "voo_price": 680.68,
+      "score": 75,
+      "reason": "상대적으로 양호한 성장·가격·재무 조건"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "SLB",
+      "action": "분할 매수 검토",
+      "price": 47.03,
+      "price_as_of": "2026-12-24",
+      "voo_price": 680.68,
+      "score": 74,
+      "reason": "상대적으로 양호한 성장·가격·재무 조건"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "ORCL",
+      "action": "조건부 진입 대기",
+      "price": 120.04,
+      "price_as_of": "2026-12-24",
+      "voo_price": 680.68,
+      "score": 74,
+      "reason": "큰 폭의 잉여현금흐름 적자: 자본지출·차입부담 회복 확인 전 적극 매수 보류"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "VST",
+      "action": "조건부 진입 대기",
+      "price": 148.74,
+      "price_as_of": "2026-12-24",
+      "voo_price": 680.68,
+      "score": 66,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "META",
+      "action": "조건부 진입 대기",
+      "price": 736.89,
+      "price_as_of": "2026-12-24",
+      "voo_price": 680.68,
+      "score": 65,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "MSFT",
+      "action": "조건부 진입 대기",
+      "price": 466.63,
+      "price_as_of": "2026-12-24",
+      "voo_price": 680.68,
+      "score": 59,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "SHW",
+      "action": "조건부 진입 대기",
+      "price": 346.83,
+      "price_as_of": "2026-12-24",
+      "voo_price": 680.68,
+      "score": 56,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "JPM",
+      "action": "조건부 진입 대기",
+      "price": 311.5,
+      "price_as_of": "2026-12-24",
+      "voo_price": 680.68,
+      "score": 54,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "GE",
+      "action": "조건부 진입 대기",
+      "price": 360.12,
+      "price_as_of": "2026-12-24",
+      "voo_price": 680.68,
+      "score": 53,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "ISRG",
+      "action": "조건부 진입 대기",
+      "price": 438.28,
+      "price_as_of": "2026-12-24",
+      "voo_price": 680.68,
+      "score": 53,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "WMT",
+      "action": "조건부 진입 대기",
+      "price": 124.71,
+      "price_as_of": "2026-12-24",
+      "voo_price": 680.68,
+      "score": 45,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "HD",
+      "action": "대기",
+      "price": 332.4,
+      "price_as_of": "2026-12-24T00:00:00+00:00",
+      "voo_price": 680.68,
+      "score": null,
+      "reason": "가격 또는 최소 실적 지표 수집 실패"
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "PLD",
+      "action": "대기",
+      "price": 133.04,
+      "price_as_of": "2026-12-24T00:00:00+00:00",
+      "voo_price": 680.68,
+      "score": null,
+      "reason": "가격 또는 최소 실적 지표 수집 실패"
     }
   ],
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "last_allocation": {
     "cash_short": 45,
     "us_index": 25,
