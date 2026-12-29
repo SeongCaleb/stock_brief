@@ -8590,9 +8590,149 @@
       "voo_price": 680.68,
       "score": null,
       "reason": "가격 또는 최소 실적 지표 수집 실패"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "TMUS",
+      "action": "분할 매수 검토",
+      "price": 171.25,
+      "price_as_of": "2026-12-28",
+      "voo_price": 679.22,
+      "score": 81,
+      "reason": "상대적으로 양호한 성장·가격·재무 조건"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "LLY",
+      "action": "분할 매수 검토",
+      "price": 1346.24,
+      "price_as_of": "2026-12-28",
+      "voo_price": 679.22,
+      "score": 79,
+      "reason": "상대적으로 양호한 성장·가격·재무 조건"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "BKNG",
+      "action": "분할 매수 검토",
+      "price": 151.58,
+      "price_as_of": "2026-12-28",
+      "voo_price": 679.22,
+      "score": 74,
+      "reason": "상대적으로 양호한 성장·가격·재무 조건"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "FCX",
+      "action": "조건부 진입 대기",
+      "price": 51.47,
+      "price_as_of": "2026-12-28",
+      "voo_price": 679.22,
+      "score": 78,
+      "reason": "3개월 급락에 따른 하락 추세·실적 원인 확인"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "ORCL",
+      "action": "조건부 진입 대기",
+      "price": 117.71,
+      "price_as_of": "2026-12-28",
+      "voo_price": 679.22,
+      "score": 74,
+      "reason": "큰 폭의 잉여현금흐름 적자: 자본지출·차입부담 회복 확인 전 적극 매수 보류"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "CAT",
+      "action": "조건부 진입 대기",
+      "price": 586.31,
+      "price_as_of": "2026-12-28",
+      "voo_price": 679.22,
+      "score": 60,
+      "reason": "3개월 급락에 따른 하락 추세·실적 원인 확인"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "BLK",
+      "action": "조건부 진입 대기",
+      "price": 1141.53,
+      "price_as_of": "2026-12-28",
+      "voo_price": 679.22,
+      "score": 59,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "KO",
+      "action": "조건부 진입 대기",
+      "price": 94.86,
+      "price_as_of": "2026-12-28",
+      "voo_price": 679.22,
+      "score": 54,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "CVX",
+      "action": "조건부 진입 대기",
+      "price": 213.21,
+      "price_as_of": "2026-12-28",
+      "voo_price": 679.22,
+      "score": 50,
+      "reason": "가격/가설 확인 조건 필요"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "CEG",
+      "action": "조건부 진입 대기",
+      "price": 275.06,
+      "price_as_of": "2026-12-28",
+      "voo_price": 679.22,
+      "score": 49,
+      "reason": "큰 폭의 잉여현금흐름 적자: 자본지출·차입부담 회복 확인 전 적극 매수 보류"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "CRM",
+      "action": "조건부 진입 대기",
+      "price": 156.03,
+      "price_as_of": "2026-12-28",
+      "voo_price": 679.22,
+      "score": 49,
+      "reason": "3개월 급락에 따른 하락 추세·실적 원인 확인"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "WELL",
+      "action": "대기",
+      "price": 265.3,
+      "price_as_of": "2026-12-28",
+      "voo_price": 679.22,
+      "score": 44,
+      "reason": "기대 수익 대비 불확실성 또는 가격 부담"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "GOOGL",
+      "action": "대기",
+      "price": 290.16,
+      "price_as_of": "2026-12-28T00:00:00+00:00",
+      "voo_price": 679.22,
+      "score": null,
+      "reason": "가격 또는 최소 실적 지표 수집 실패"
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "TSLA",
+      "action": "대기",
+      "price": 385.83,
+      "price_as_of": "2026-12-28T00:00:00+00:00",
+      "voo_price": 679.22,
+      "score": null,
+      "reason": "가격 또는 최소 실적 지표 수집 실패"
     }
   ],
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "last_allocation": {
     "cash_short": 45,
     "us_index": 25,

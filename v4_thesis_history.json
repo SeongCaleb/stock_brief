@@ -1,23 +1,23 @@
 {
   "latest": {
     "ORCL": {
-      "date": "2026-12-28",
-      "price": 120.04,
-      "forward_pe": 11.044844,
+      "date": "2026-12-29",
+      "price": 117.71,
+      "forward_pe": 10.8304615,
       "growth_estimate_pct": 32.51,
       "source": "https://finance.yahoo.com/quote/ORCL"
     },
     "TMUS": {
-      "date": "2026-12-28",
-      "price": 172.89,
-      "forward_pe": 12.0284195,
+      "date": "2026-12-29",
+      "price": 171.25,
+      "forward_pe": 12.039968,
       "growth_estimate_pct": 24.76,
       "source": "https://finance.yahoo.com/quote/TMUS"
     },
     "BKNG": {
-      "date": "2026-12-28",
-      "price": 153.0,
-      "forward_pe": 12.508482,
+      "date": "2026-12-29",
+      "price": 151.58,
+      "forward_pe": 12.39239,
       "growth_estimate_pct": 17.44,
       "source": "https://finance.yahoo.com/quote/BKNG"
     },
@@ -85,79 +85,79 @@
       "source": "https://finance.yahoo.com/quote/NVDA"
     },
     "CRM": {
-      "date": "2026-12-24",
-      "price": 153.8,
-      "forward_pe": 9.552973,
+      "date": "2026-12-29",
+      "price": 156.03,
+      "forward_pe": 9.689324,
       "growth_estimate_pct": -6.87,
       "source": "https://finance.yahoo.com/quote/CRM"
     },
     "GOOGL": {
-      "date": "2026-12-24",
-      "price": 289.42,
-      "forward_pe": 18.795473,
+      "date": "2026-12-29",
+      "price": 290.16,
+      "forward_pe": 18.760681,
       "growth_estimate_pct": -23.64,
       "source": "https://finance.yahoo.com/quote/GOOGL"
     },
     "TSLA": {
-      "date": "2026-12-24",
-      "price": 394.02,
-      "forward_pe": 182.39049,
+      "date": "2026-12-29",
+      "price": 385.83,
+      "forward_pe": 178.21329,
       "growth_estimate_pct": 25.05,
       "source": "https://finance.yahoo.com/quote/TSLA"
     },
     "KO": {
-      "date": "2026-12-24",
-      "price": 93.59,
-      "forward_pe": 26.485437,
+      "date": "2026-12-29",
+      "price": 94.86,
+      "forward_pe": 26.844841,
       "growth_estimate_pct": 5.31,
       "source": "https://finance.yahoo.com/quote/KO"
     },
     "LLY": {
-      "date": "2026-12-24",
-      "price": 1329.23,
-      "forward_pe": 26.11986,
+      "date": "2026-12-29",
+      "price": 1346.24,
+      "forward_pe": 26.454113,
       "growth_estimate_pct": 42.82,
       "source": "https://finance.yahoo.com/quote/LLY"
     },
     "BLK": {
-      "date": "2026-12-24",
-      "price": 1129.72,
-      "forward_pe": 17.582933,
+      "date": "2026-12-29",
+      "price": 1141.53,
+      "forward_pe": 17.766745,
       "growth_estimate_pct": 11.76,
       "source": "https://finance.yahoo.com/quote/BLK"
     },
     "CAT": {
-      "date": "2026-12-24",
-      "price": 586.4,
-      "forward_pe": 18.216917,
+      "date": "2026-12-29",
+      "price": 586.31,
+      "forward_pe": 18.21412,
       "growth_estimate_pct": 18.98,
       "source": "https://finance.yahoo.com/quote/CAT"
     },
     "CVX": {
-      "date": "2026-12-24",
-      "price": 208.5,
-      "forward_pe": 12.828488,
+      "date": "2026-12-29",
+      "price": 213.21,
+      "forward_pe": 13.118276,
       "growth_estimate_pct": -11.03,
       "source": "https://finance.yahoo.com/quote/CVX"
     },
     "FCX": {
-      "date": "2026-12-24",
-      "price": 51.53,
-      "forward_pe": 12.67579,
+      "date": "2026-12-29",
+      "price": 51.47,
+      "forward_pe": 12.661031,
       "growth_estimate_pct": 30.86,
       "source": "https://finance.yahoo.com/quote/FCX"
     },
     "CEG": {
-      "date": "2026-12-24",
-      "price": 279.81,
-      "forward_pe": 21.050209,
+      "date": "2026-12-29",
+      "price": 275.06,
+      "forward_pe": 20.553984,
       "growth_estimate_pct": 5.83,
       "source": "https://finance.yahoo.com/quote/CEG"
     },
     "WELL": {
-      "date": "2026-12-24",
-      "price": 262.81,
-      "forward_pe": 88.3395,
+      "date": "2026-12-29",
+      "price": 265.3,
+      "forward_pe": 89.17647,
       "growth_estimate_pct": 8.58,
       "source": "https://finance.yahoo.com/quote/WELL"
     },
@@ -505,5 +505,5 @@
       "source": "https://finance.yahoo.com/quote/AB"
     }
   },
-  "last_sent_date": "2026-12-28"
+  "last_sent_date": "2026-12-29"
 }
