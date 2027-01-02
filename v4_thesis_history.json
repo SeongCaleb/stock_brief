@@ -1,21 +1,21 @@
 {
   "latest": {
     "ORCL": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "price": 111.04,
       "forward_pe": 10.216757,
       "growth_estimate_pct": 32.51,
       "source": "https://finance.yahoo.com/quote/ORCL"
     },
     "TMUS": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "price": 168.82,
-      "forward_pe": 11.868772,
+      "forward_pe": 11.858059,
       "growth_estimate_pct": 24.76,
       "source": "https://finance.yahoo.com/quote/TMUS"
     },
     "BKNG": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "price": 145.33,
       "forward_pe": 11.877859,
       "growth_estimate_pct": 17.47,
@@ -176,9 +176,9 @@
       "source": "https://finance.yahoo.com/quote/AAPL"
     },
     "MSFT": {
-      "date": "2026-12-30",
-      "price": 461.84,
-      "forward_pe": 19.062391,
+      "date": "2027-01-02",
+      "price": 457.31,
+      "forward_pe": 18.875416,
       "growth_estimate_pct": 20.89,
       "source": "https://finance.yahoo.com/quote/MSFT"
     },
@@ -253,10 +253,10 @@
       "source": "https://finance.yahoo.com/quote/PLD"
     },
     "AMZN": {
-      "date": "2026-12-28",
-      "price": 274.21,
-      "forward_pe": 25.084734,
-      "growth_estimate_pct": -16.43,
+      "date": "2027-01-02",
+      "price": 270.02,
+      "forward_pe": 24.701431,
+      "growth_estimate_pct": -16.4,
       "source": "https://finance.yahoo.com/quote/AMZN"
     },
     "NFLX": {
@@ -337,72 +337,72 @@
       "source": "https://finance.yahoo.com/quote/AVGO"
     },
     "ADBE": {
-      "date": "2026-12-28",
-      "price": 209.3,
-      "forward_pe": 6.794186,
-      "growth_estimate_pct": 9.91,
+      "date": "2027-01-02",
+      "price": 202.2,
+      "forward_pe": 6.565519,
+      "growth_estimate_pct": 9.88,
       "source": "https://finance.yahoo.com/quote/ADBE"
     },
     "DIS": {
-      "date": "2026-12-28",
-      "price": 136.27,
-      "forward_pe": 15.848574,
+      "date": "2027-01-02",
+      "price": 133.12,
+      "forward_pe": 15.482219,
       "growth_estimate_pct": 12.73,
       "source": "https://finance.yahoo.com/quote/DIS"
     },
     "PG": {
-      "date": "2026-12-28",
-      "price": 176.49,
-      "forward_pe": 23.724102,
-      "growth_estimate_pct": 6.33,
+      "date": "2027-01-02",
+      "price": 172.63,
+      "forward_pe": 23.205235,
+      "growth_estimate_pct": 6.34,
       "source": "https://finance.yahoo.com/quote/PG"
     },
     "ABBV": {
-      "date": "2026-12-28",
-      "price": 292.62,
-      "forward_pe": 18.024366,
+      "date": "2027-01-02",
+      "price": 290.78,
+      "forward_pe": 17.91103,
       "growth_estimate_pct": 16.07,
       "source": "https://finance.yahoo.com/quote/ABBV"
     },
     "GS": {
-      "date": "2026-12-28",
-      "price": 819.19,
-      "forward_pe": 11.056324,
-      "growth_estimate_pct": 4.45,
+      "date": "2027-01-02",
+      "price": 797.02,
+      "forward_pe": 10.757104,
+      "growth_estimate_pct": 4.58,
       "source": "https://finance.yahoo.com/quote/GS"
     },
     "ETN": {
-      "date": "2026-12-28",
-      "price": 335.28,
-      "forward_pe": 20.493687,
-      "growth_estimate_pct": 18.73,
+      "date": "2027-01-02",
+      "price": 324.49,
+      "forward_pe": 19.836182,
+      "growth_estimate_pct": 18.72,
       "source": "https://finance.yahoo.com/quote/ETN"
     },
     "XOM": {
-      "date": "2026-12-28",
-      "price": 160.16,
-      "forward_pe": 13.147202,
-      "growth_estimate_pct": -9.71,
+      "date": "2027-01-02",
+      "price": 163.73,
+      "forward_pe": 13.446436,
+      "growth_estimate_pct": -9.52,
       "source": "https://finance.yahoo.com/quote/XOM"
     },
     "NEM": {
-      "date": "2026-12-28",
-      "price": 108.69,
-      "forward_pe": 10.9369955,
+      "date": "2027-01-02",
+      "price": 105.95,
+      "forward_pe": 10.650382,
       "growth_estimate_pct": 8.5,
       "source": "https://finance.yahoo.com/quote/NEM"
     },
     "SO": {
-      "date": "2026-12-28",
-      "price": 94.38,
-      "forward_pe": 19.05104,
+      "date": "2027-01-02",
+      "price": 92.63,
+      "forward_pe": 18.697794,
       "growth_estimate_pct": 5.51,
       "source": "https://finance.yahoo.com/quote/SO"
     },
     "O": {
-      "date": "2026-12-28",
-      "price": 59.93,
-      "forward_pe": 38.58933,
+      "date": "2027-01-02",
+      "price": 57.68,
+      "forward_pe": 35.63111,
       "growth_estimate_pct": -0.15,
       "source": "https://finance.yahoo.com/quote/O"
     },
@@ -505,5 +505,5 @@
       "source": "https://finance.yahoo.com/quote/AB"
     }
   },
-  "last_sent_date": "2027-01-01"
+  "last_sent_date": "2027-01-02"
 }
